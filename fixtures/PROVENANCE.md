@@ -1,0 +1,9 @@
+# Fixture provenance and distribution rights
+
+The campaign MP4 files and SRT sidecars were created for Magic Encoder using the project's `scripts/generate_fixtures.py`. The images are algorithmically generated solid colors and rectangles. The audio consists only of mathematically synthesized sine waves, with an intentionally clipped variant. The caption wording is original and describes those generated panels. There is no downloaded footage, music, customer content, recognizable person, logo, external image, font file or other incorporated asset.
+
+The fixture assets, sidecars, authored timing truth and this fixture documentation are dedicated under CC0 1.0 Universal. The complete legal text is retained as `fixtures/LICENSE` (SPDX identifier `CC0-1.0`). This dedication covers the project's own fixture contributions and makes no representation of an exclusive right over elementary geometry, colors, mathematical signals or format conventions.
+
+The local generation tool is FFmpeg 6.1.1 from the Ubuntu system installation, using `libx264` and native AAC for these fixtures. Running a codec to produce original media does not put FFmpeg program code into that media. No FFmpeg binary or codec library is bundled in this fixture folder. Rights and obligations for distributing the application and any separately bundled FFmpeg build are documented separately in the project's dependency/license material. A software license does not by itself settle codec patent obligations in every jurisdiction; the application must not claim an unrestricted universal patent clearance.
+
+The generated receipt `truth.json` records hashes and the exact FFmpeg version for the retained fixture copy. The script is the retained reconstruction input. The MP4 and SRT files are final fixtures and regression deliverables, not disposable production-media downloads.

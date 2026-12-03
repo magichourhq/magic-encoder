@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "contract_id": "magic-encoder-vertical-campaign-v1",
+  "pinned_at_utc": "2026-12-02T08:26:19Z",
+  "title": "Four-second vertical campaign for Instagram Reels and LinkedIn video ads",
+  "status": "internal_delivery_contract_not_upload_certification",
+  "duration_seconds": 4.0,
+  "duration_tolerance_output_frames": 1,
+  "geometry_policy": "normalize_rotation_scale_to_fit_pad_black_no_crop",
+  "preserve_originals": true,
+  "stream_copy_when_compatible": true,
+  "container": "mp4",
+  "video": {
+    "codec": "h264",
+    "stream_count": 1,
+    "pixel_format": "yuv420p",
+    "sample_aspect_ratio": "1:1",
+    "progressive": true,
+    "rotation_degrees": 0,
+    "frame_rate_policy": "constant",
+    "frame_timestamp_tolerance_seconds": 0.001
+  },
+  "audio": {
+    "codec": "aac",
+    "stream_count": 1,
+    "channels": 2,
+    "sample_rate_hz": 48000,
+    "target_bitrate_bps": 192000,
+    "minimum_nominal_bitrate_bps": 128000,
+    "max_sample_peak_dbfs": -1.0,
+    "peak_measurement_tolerance_db": 0.1,
+    "historical_clipping_repair_claim": false
+  },
+  "captions": {
+    "required": true,
+    "format": "srt",
+    "encoding": "utf-8",
+    "filename": "same_media_basename.srt",
+    "embedded_subtitle_streams": 0,
+    "plain_text_only": true,
+    "reject_negative_timing": true,
+    "reject_overlaps": true,
+    "reject_out_of_bounds": true,
+    "semantic_sync_requires_oracle_or_human": true,
+    "oracle_tolerance_seconds": 0.08
+  },
+  "extra_streams_allowed": false,
+  "destinations": [
+    {"id": "reels", "name": "Instagram Reels campaign", "width": 1080, "height": 1920, "fps": "30/1", "fps_num": 30, "fps_den": 1, "min_size_bytes": 0, "max_size_bytes": 4000000000},
+    {"id": "linkedin", "name": "LinkedIn video ad campaign", "width": 1080, "height": 1350, "fps": "25/1", "fps_num": 25, "fps_den": 1, "min_size_bytes": 75000, "max_size_bytes": 500000000}
+  ],
+  "platform_source_notes": {
+    "reels": "Current primary-source indexed Meta Ads Guide text only; direct retrieval inaccessible. The guide recommends 1440x2560. 1080x1920 is our internal target within stated size/aspect bounds.",
+    "linkedin": "Marketing page recommends30fps; Help says less than30fps. CFR25 conservatively resolves the published conflict. SRT optional at platform, required here."
+  },
+  "sources": [
+    {"id": "meta-reels", "url": "https://business-auth.facebook.com/business/ads-guide/update/video/instagram-reels/outcome-engagement?locale=en_GB", "accessed_utc": "2026-12-02T08:26:19Z", "access": "primary_source_indexed_text_direct_inaccessible"},
+    {"id": "linkedin-marketing", "url": "https://business.linkedin.com/advertise/ads/sponsored-content/video-ads/specs", "accessed_utc": "2026-12-02T08:26:19Z", "access": "full_page"},
+    {"id": "linkedin-help", "url": "https://www.linkedin.com/help/lms/answer/a424737/video-ads-advertising-specifications", "accessed_utc": "2026-12-02T08:26:19Z", "access": "full_page"}
+  ]
+}

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "magic-encoder"
+version = "0.1.0"
+description = "Local batch conversion and checked delivery by Magic Hour"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "GPL-3.0-or-later"
+dependencies = ["PySide6-Essentials==6.8.3", "shiboken6==6.8.3"]
+
+[project.scripts]
+magic-encoder = "magic_encoder.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["magic_encoder*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

@@ -1,0 +1,11 @@
+Magic Encoder by Magic Hour is a free, GPL-3.0-or-later desktop app for local batch conversion and checked delivery. This early release targets Ubuntu 24.04 ARM64 with X11/XWayland. Other binary platforms are unverified.
+
+Download `magic-encoder-0.1.0-linux-aarch64.tar.gz`, verify its SHA-256 against `RELEASE-SHA256SUMS`, and follow the repository installation instructions. The archive contains the complete runtime, fixtures, build/test sources, exact third-party corresponding-source materials and notices. No account, activation, telemetry, network connection or paid component is required to run the app.
+
+Import a folder, review blockers/warnings and proposed fixes, approve the plans, export the queue, recheck the actual output and create a manifest/ZIP. Original files and successful outputs are preserved. The release includes per-file cancel/retry, compatible copying and interrupted-work recovery.
+
+The release assets also include the actual checked 12-output campaign ZIP and a native side-by-side Magic Encoder/Shutter Encoder demo. The video uses edited excerpts from independent recordings and is not a speed comparison. The Shutter result reflects the selected tested workflow, not an optimality claim. Native Adobe benchmarking was waived; Adobe project files and AME preset import are not supported or claimed.
+
+Verification: 323 tests passed in each of the main and retained-source rebuild runs; clean offline runtime installation, real queue exports, output checks and both frozen interruption/recovery lanes passed. The final exploratory run recorded 624 passes and one preserved interruption-observer failure, with diagnosis and successful unchanged replays. See `RELEASE-VERIFICATION.json` and the embedded evidence for exact scopes. Source rebuilding reused existing host Python dependencies; fresh-machine dependency installation and bit-for-bit rebuilding are not claimed. Full Git-clone regression setup requires the retained package/source inputs described in `docs/REBUILD.md`.
+
+Known limits: lowering clipped audio does not recover lost detail; semantic caption sync requires explicit timing references or human review. Some CJK glyphs are absent from the packaged font. The bounded delivery workflow does not promise arbitrary codec/damaged-input support. Historical paths in the evidence are provenance only.

@@ -1,0 +1,144 @@
+{
+  "01_wrong_dimensions.mp4": {
+    "caption_anchors": [
+      {
+        "id": "blue_panel",
+        "start": 0.5,
+        "end": 1.5,
+        "text": "BLUE PANEL"
+      },
+      {
+        "id": "green_panel",
+        "start": 2.0,
+        "end": 3.0,
+        "text": "GREEN PANEL"
+      },
+      {
+        "id": "amber_panel",
+        "start": 3.6,
+        "end": 4.0,
+        "text": "AMBER PANEL"
+      }
+    ],
+    "caption_reference": "Original synthetic panel timing from fixtures/truth.json"
+  },
+  "02_variable_fps.mp4": {
+    "caption_anchors": [
+      {
+        "id": "blue_panel",
+        "start": 0.5,
+        "end": 1.5,
+        "text": "BLUE PANEL"
+      },
+      {
+        "id": "green_panel",
+        "start": 2.0,
+        "end": 3.0,
+        "text": "GREEN PANEL"
+      },
+      {
+        "id": "amber_panel",
+        "start": 3.6,
+        "end": 4.0,
+        "text": "AMBER PANEL"
+      }
+    ],
+    "caption_reference": "Original synthetic panel timing from fixtures/truth.json"
+  },
+  "03_incorrect_rotation.mp4": {
+    "caption_anchors": [
+      {
+        "id": "blue_panel",
+        "start": 0.5,
+        "end": 1.5,
+        "text": "BLUE PANEL"
+      },
+      {
+        "id": "green_panel",
+        "start": 2.0,
+        "end": 3.0,
+        "text": "GREEN PANEL"
+      },
+      {
+        "id": "amber_panel",
+        "start": 3.6,
+        "end": 4.0,
+        "text": "AMBER PANEL"
+      }
+    ],
+    "caption_reference": "Original synthetic panel timing from fixtures/truth.json",
+    "rotation_override": 0
+  },
+  "04_clipped_audio.mp4": {
+    "caption_anchors": [
+      {
+        "id": "blue_panel",
+        "start": 0.5,
+        "end": 1.5,
+        "text": "BLUE PANEL"
+      },
+      {
+        "id": "green_panel",
+        "start": 2.0,
+        "end": 3.0,
+        "text": "GREEN PANEL"
+      },
+      {
+        "id": "amber_panel",
+        "start": 3.6,
+        "end": 4.0,
+        "text": "AMBER PANEL"
+      }
+    ],
+    "caption_reference": "Original synthetic panel timing from fixtures/truth.json",
+    "accept_clipped": true
+  },
+  "05_caption_drift.mp4": {
+    "caption_anchors": [
+      {
+        "id": "blue_panel",
+        "start": 0.5,
+        "end": 1.5,
+        "text": "BLUE PANEL"
+      },
+      {
+        "id": "green_panel",
+        "start": 2.0,
+        "end": 3.0,
+        "text": "GREEN PANEL"
+      },
+      {
+        "id": "amber_panel",
+        "start": 3.6,
+        "end": 4.0,
+        "text": "AMBER PANEL"
+      }
+    ],
+    "caption_reference": "Original synthetic panel timing from fixtures/truth.json",
+    "caption_offset_ms": -600,
+    "trim_captions": true
+  },
+  "06_unchanged.mp4": {
+    "caption_anchors": [
+      {
+        "id": "blue_panel",
+        "start": 0.5,
+        "end": 1.5,
+        "text": "BLUE PANEL"
+      },
+      {
+        "id": "green_panel",
+        "start": 2.0,
+        "end": 3.0,
+        "text": "GREEN PANEL"
+      },
+      {
+        "id": "amber_panel",
+        "start": 3.6,
+        "end": 4.0,
+        "text": "AMBER PANEL"
+      }
+    ],
+    "caption_reference": "Original synthetic panel timing from fixtures/truth.json"
+  }
+}

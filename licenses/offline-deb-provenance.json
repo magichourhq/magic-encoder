@@ -1,0 +1,71 @@
+{
+  "captured_utc": "2026-12-02T08:32:41Z",
+  "packages": [
+    {
+      "file": "libxcb-cursor0_0.1.4-1build1_arm64.deb",
+      "bytes": 10602,
+      "sha256": "3f46f48bc0ff4fd6cd566541cd047cc9e5c0afd5d4fb24eb4f07e53f1d0e2e50",
+      "control_fields": "Package: libxcb-cursor0\nVersion: 0.1.4-1build1\nSource: xcb-util-cursor\nArchitecture: arm64",
+      "origin": "Ubuntu24.04 noble apt signed package indexes",
+      "url": "https://ports.ubuntu.com/ubuntu-ports/pool/universe/x/xcb-util-cursor/libxcb-cursor0_0.1.4-1build1_arm64.deb",
+      "package": "libxcb-cursor0",
+      "version": "0.1.4-1build1",
+      "architecture": "arm64"
+    },
+    {
+      "file": "libxcb-icccm4_0.4.1-1.1build3_arm64.deb",
+      "bytes": 10534,
+      "sha256": "6151a4c23f743685cd124e0a288064c08deeaae865eeb5aa04dfd3f188859351",
+      "control_fields": "Package: libxcb-icccm4\nVersion: 0.4.1-1.1build3\nSource: xcb-util-wm\nArchitecture: arm64",
+      "origin": "Ubuntu24.04 noble apt signed package indexes",
+      "url": "https://ports.ubuntu.com/ubuntu-ports/pool/main/x/xcb-util-wm/libxcb-icccm4_0.4.1-1.1build3_arm64.deb",
+      "package": "libxcb-icccm4",
+      "version": "0.4.1-1.1build3",
+      "architecture": "arm64"
+    },
+    {
+      "file": "libxcb-image0_0.4.0-2build1_arm64.deb",
+      "bytes": 10834,
+      "sha256": "b04b31296932a8a0aa331eadd9da0003b0fa59aa60c0cb68fe974e4253eb891c",
+      "control_fields": "Package: libxcb-image0\nVersion: 0.4.0-2build1\nSource: xcb-util-image\nArchitecture: arm64",
+      "origin": "Ubuntu24.04 noble apt signed package indexes",
+      "url": "https://ports.ubuntu.com/ubuntu-ports/pool/main/x/xcb-util-image/libxcb-image0_0.4.0-2build1_arm64.deb",
+      "package": "libxcb-image0",
+      "version": "0.4.0-2build1",
+      "architecture": "arm64"
+    },
+    {
+      "file": "libxcb-keysyms1_0.4.0-1build4_arm64.deb",
+      "bytes": 7984,
+      "sha256": "77ab9d4bf1c7c84e2e29e5c20de7e44dac023a0c3f6c042f7ef486126f3469c3",
+      "control_fields": "Package: libxcb-keysyms1\nVersion: 0.4.0-1build4\nSource: xcb-util-keysyms\nArchitecture: arm64",
+      "origin": "Ubuntu24.04 noble apt signed package indexes",
+      "url": "https://ports.ubuntu.com/ubuntu-ports/pool/main/x/xcb-util-keysyms/libxcb-keysyms1_0.4.0-1build4_arm64.deb",
+      "package": "libxcb-keysyms1",
+      "version": "0.4.0-1build4",
+      "architecture": "arm64"
+    },
+    {
+      "file": "libxcb-render-util0_0.3.9-1build4_arm64.deb",
+      "bytes": 9648,
+      "sha256": "15352905a205b7adab3d5556c45d9a0f90ffab1fe7f0de8da86d25e643644e34",
+      "control_fields": "Package: libxcb-render-util0\nVersion: 0.3.9-1build4\nSource: xcb-util-renderutil\nArchitecture: arm64",
+      "origin": "Ubuntu24.04 noble apt signed package indexes",
+      "url": "https://ports.ubuntu.com/ubuntu-ports/pool/main/x/xcb-util-renderutil/libxcb-render-util0_0.3.9-1build4_arm64.deb",
+      "package": "libxcb-render-util0",
+      "version": "0.3.9-1build4",
+      "architecture": "arm64"
+    },
+    {
+      "file": "libxcb-util1_0.4.0-1build3_arm64.deb",
+      "bytes": 10650,
+      "sha256": "f61e6cc77672ed8694a415a0afd7027f0b5d7db7dee1de86e9e547e56f2aca44",
+      "control_fields": "Package: libxcb-util1\nVersion: 0.4.0-1build3\nSource: xcb-util\nArchitecture: arm64",
+      "origin": "Ubuntu24.04 noble apt signed package indexes",
+      "url": "https://ports.ubuntu.com/ubuntu-ports/pool/main/x/xcb-util/libxcb-util1_0.4.0-1build3_arm64.deb",
+      "package": "libxcb-util1",
+      "version": "0.4.0-1build3",
+      "architecture": "arm64"
+    }
+  ]
+}

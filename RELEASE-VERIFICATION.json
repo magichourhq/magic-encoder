@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "release": "v0.1.0",
+  "application": "Magic Encoder by Magic Hour",
+  "license": "GPL-3.0-or-later",
+  "repository": "https://github.com/magichourhq/magic-encoder",
+  "verified_binary_platform": "Ubuntu24.04ARM64/aarch64; X11/XWayland desktop",
+  "original_implementation_commit": "038e814",
+  "runtime_download_url": "https://github.com/magichourhq/magic-encoder/releases/download/v0.1.0/magic-encoder-0.1.0-linux-aarch64.tar.gz",
+  "runtime_archive": {
+    "path": "magic-encoder-0.1.0-linux-aarch64.tar.gz",
+    "bytes": 336715764,
+    "sha256": "dae0fa4c2bf4df8861aab9a527400aeb332cdfb149ffa5dee87495bcc2a296a6"
+  },
+  "delivery_zip": {
+    "path": "delivery.zip",
+    "bytes": 1444203,
+    "sha256": "91111c94a8b735998819e55f5f75ea12843a85269722b3f121db0d97709373ee"
+  },
+  "demo": {
+    "path": "native-side-by-side.mp4",
+    "bytes": 6785558,
+    "sha256": "93e279b00d3c991104e47d0254e97f15ff54c376c55f944f78ac64ee6c1f876d"
+  },
+  "clock": {
+    "started_at_utc": "2026-12-02T08:34:48.758093+00:00",
+    "finished_at_utc": "2026-12-02T20:36:13.597760+00:00",
+    "actual_elapsed_seconds": 43284.84,
+    "required_seconds": 43200
+  },
+  "checks": {
+    "root_regression_suite": {
+      "tests": 323,
+      "passed": 323,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "fresh_sourcekit_regression_suite": {
+      "tests": 323,
+      "passed": 323,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "scope": "Existing host dependencies; freshly compiled retained-source x264/FFmpeg/helper; original e38e input source/tool correspondence to finaldae0 independently checked."
+    },
+    "final_varied_run": {
+      "cases_passed": 624,
+      "cases_failed": 1,
+      "stopped_reason": "deadline",
+      "failure_seed": 202612030687,
+      "reconciliation": "Injected observer completed-before-boundary failure remains preserved. Exact unchanged replay passed at initialization; separate frozen tests prove positive-progress recovery. Original raw progress bytes and exact observation race unknown.",
+      "all_green_claim": false
+    },
+    "delivery": {
+      "destinations": 2,
+      "media_files": 12,
+      "caption_files": 12,
+      "zip_members": 25,
+      "geometry_timing_streams_captions_and_actual_folder_checked": true,
+      "compatible_reels_media_byte_identical": true
+    },
+    "clean_offline_runtime": "passed; isolated network-none/read-only runtime without host venv",
+    "frozen_native_preset_reuse": "passed all17fields in two actual fresh processes",
+    "interruption": "passed distinct positive-progress PID1 and host-owner-only death/resume cases",
+    "runtime_network_observation": "No AF_INET/AF_INET6 calls in tested actual startup/fullcampaign/export/check/ZIP flows",
+    "component_distribution_audit": "96ELFs/164static source files/32corresponding-source files/51Qt notices accounted for"
+  },
+  "limits": [
+    "Native Adobe access/benchmark waived by direct user clarification; no Adobe project or EPR preset compatibility claimed.",
+    "Selected Shutter20.5 native workflow on isolated ARM64 Java/referenceFFmpeg; not an optimality or speed comparison.",
+    "Pinned synthetic campaign; no platform upload/ad approval or arbitrary perceptual-quality certification.",
+    "Semantic caption sync needs a trusted reference or human review. Sample peak is not true peak; clipped distortion is retained as a warning.",
+    "Other binary architectures/nativeWayland, fresh-machine source dependency installation, modifiedQt and bit-for-bit upstream wheel/FFmpeg rebuild are unverified.",
+    "Bundled font lacks some CJK glyphs; Unicode file operations passed."
+  ],
+  "third_party_source": "Exact corresponding-source files, notices and provenance are inside the runtime archive.",
+  "source_dependency_scope": "Full source-suite setup requires retained deb/source inputs from the archive as described in docs/REBUILD.md; source rebuild reused existing host Python dependencies.",
+  "evidence_scope": "The runtime includes curated build-time evidence. Later exact-archive acceptance was audited separately; it is summarized here without private local work logs.",
+  "publication_audit_sha256": "5a109914be0e12ea09847a5c38d904f411c9cd189b6cd433ec077e553485a0e5",
+  "independent_final_review_sha256": "c195e40a254338bf44fb3b26a06d5d4267d9ec7ecfe388bb93bedd966947a006"
+}

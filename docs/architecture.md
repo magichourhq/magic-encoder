@@ -1,0 +1,21 @@
+# Native local architecture
+
+The application follows the delivery contract and rights-cleared fixture requirements pinned before the build clock.
+
+Python standard-library core, PySide6 native Widgets interface. No web server, telemetry, updater, account or network client. The GUI and CLI call the same inspection/planning/export/verification functions; the internal regression suite exercises those functions and real FFmpeg processes.
+
+Local media paths only, never URL inputs. ffmpeg/ffprobe receive argument arrays, file/pipe protocol whitelists, bounded threads, explicit stream maps and timeouts. Imports skip symlinks and outputs. Source fingerprints and output hashes retain provenance without copying originals. Output names are safe generated names inside a new package directory. A destination cannot overwrite a source or be nested in the imported source folder.
+
+Queue records are persisted in SQLite at a task-selected local project path. Completed files are immutable; retry writes a new temporary output before atomic commit. A single writer owns a queue. Crash recovery marks incomplete processes pending and reconciles any atomic-commit gap by output hash and verification. It never blindly trusts a previous 'done' string. Cancel stops only the current job, cleans its temporary file and leaves completed outputs alone. Resume checks unchanged input content and the exact saved preset snapshot before doing work.
+
+The delivery contract is an editable versioned JSON preset. Platform limits and stricter internal delivery choices remain distinguished. Proposed transforms are explicit: fit/pad or deliberate crop; declared rotation correction; constant frame rate conversion; chosen audio attenuation; caption offset. A conforming file is copied byte-for-byte where possible; compatible elementary streams can be remuxed with stream copy. Metadata alone does not prove actual frame timing or geometry.
+
+Preflight separates unfixable/manual blockers from planned transforms and warnings. Audio peak attenuation cannot restore clipped samples. Caption bounds/order can be checked; semantic synchronization needs an approved external timing anchor or manual review. A trusted synthetic timing map exists for the fixture campaign only. General caption semantic correctness must remain unverified without such evidence.
+
+Post-export checks inspect actual decoded frame geometry/timestamps, stream configuration, full decode, measured sample peaks and parsed sidecar cues, then compare against the frozen preset and approved timing anchors. Final package manifest records source/output hashes, transforms, warnings accepted, actual observations, checks, tool versions and relative output paths. ZIP export includes verified outputs, captions and manifest with no hidden staging/database files.
+
+Manifest publication uses Linux atomic exchange and validates the captured old entry against the project's acknowledged hashes. Displaced versions and archive attempts are retained under `.magic-encoder/manifest-history` and `zip-history`, outside the delivery folder. Create-only atomic moves preserve a concurrent temporary-file replacement; there is no shared-name check followed by unlink. The final ZIP inventory compares excluded paths' stat identities as well as their names and classifications. The archive itself is checked against each committed member hash before create-only publication.
+
+Folder readiness is a dated filesystem snapshot bound to the queue payloads. A changed queue invalidates the saved readiness result. The inventory uses directory descriptors and no-follow opens, bounds its size/depth, and treats incomplete scans as blockers. Bad receipts and unrelated files can block folder handover while good current media remains complete. Current-only packaging is an explicit scope with recorded exclusions.
+
+Linux media children use the bundled original C launcher. It validates the spawning process and actual creator thread before executing the selected local tool and requests SIGKILL on parent-thread death. This covers export, inspection and native previews without Python child-side callbacks. Strict receipt and stage-ownership validation reconciles the commit boundaries; uncertain or user-owned artifacts remain untouched.

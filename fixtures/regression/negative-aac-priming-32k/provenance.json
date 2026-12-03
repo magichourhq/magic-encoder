@@ -1,0 +1,98 @@
+{
+  "rights": "CC0-1.0",
+  "copyright": "Magic Hour,2026",
+  "description": "Original synthetic colored rectangles and550Hz tone, exact retained stress seed202612030378. AAC header explicitly declares1024 initial-padding samples; decoded firstblock spans-32ms..0 at32000Hz. No third-party/customer media.",
+  "generator_script_sha256": "810ffdc2d827a3b7af55e54d14e69f30d57e8b48c125d36f2a56a543f41cedb9",
+  "seed": 202612030378,
+  "source_profile": {
+    "name": "01_-leading-hyphen.mkv",
+    "relative": "01_-leading-hyphen.mkv",
+    "width": 216,
+    "height": 270,
+    "fps": 30,
+    "frames": 174,
+    "duration": 5.8,
+    "vfr": false,
+    "sar": "1/2",
+    "rotation": 0,
+    "audio_channels": 2,
+    "audio_rate": 32000,
+    "audio_codec": "aac",
+    "clipped": false,
+    "caption_offset_ms": 600,
+    "anchors": [
+      {
+        "start": 0.87,
+        "end": 2.03,
+        "text": "BLUE PANEL"
+      },
+      {
+        "start": 3.19,
+        "end": 4.64,
+        "text": "GREEN PANEL"
+      },
+      {
+        "start": 5.4,
+        "end": 5.72,
+        "text": "AMBER PANEL"
+      }
+    ],
+    "background": [
+      32,
+      42,
+      26
+    ],
+    "tone_hz": 550
+  },
+  "preset": {
+    "id": "stress-1",
+    "name": "Seed 202612030378 destination 1",
+    "width": 256,
+    "height": 144,
+    "fps": 30.0,
+    "duration_seconds": null,
+    "min_duration": 2.5,
+    "max_duration": 7,
+    "crf": 23,
+    "audio_bitrate": 192000,
+    "sample_rate": 44100,
+    "channels": 2,
+    "max_peak_dbfs": -1.0,
+    "fit": "pad",
+    "require_captions": true,
+    "min_bytes": 0,
+    "max_bytes": 20000000
+  },
+  "adjustments": {
+    "caption_anchors": [
+      {
+        "start": 0.87,
+        "end": 2.03,
+        "text": "BLUE PANEL"
+      },
+      {
+        "start": 3.19,
+        "end": 4.64,
+        "text": "GREEN PANEL"
+      },
+      {
+        "start": 5.4,
+        "end": 5.72,
+        "text": "AMBER PANEL"
+      }
+    ],
+    "caption_reference": "Synthetic color-panel generator, deterministic seed 202612030378",
+    "caption_offset_ms": -600,
+    "trim_captions": true
+  },
+  "files": {
+    "source.mkv": {
+      "sha256": "7dce4b3513cfa82e16161ec2eb686a7ac9630e3a3d008eae1cde72006d9f84e4",
+      "bytes": 121867
+    },
+    "source.srt": {
+      "sha256": "7d3cabd32bc5bd96d1063968b11bb866bf9ac48a6943d1d3964efd15471166da",
+      "bytes": 133
+    }
+  }
+}

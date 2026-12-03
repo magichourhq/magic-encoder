@@ -1,0 +1,105 @@
+{
+  "license": "CC0-1.0",
+  "copyright": "2026 Magic Hour",
+  "origin": "Original synthetic color panels and880Hz tone generated locally by scripts/stress_queue.py, seed202612030186. No customer or third-party media. Retained exact source exposing short AAC-tail plus frame-grid conversion.",
+  "generator_script_sha256": "810ffdc2d827a3b7af55e54d14e69f30d57e8b48c125d36f2a56a543f41cedb9",
+  "source_sha256": "204a9827df0912cf34d92f2037b1ced7dc091983064ec7dd932548f54292e398",
+  "caption_sha256": "f466b16cb24d0b382c40d3f69a8df35ab71a8fda59b311d33254382aa7dda77f",
+  "profile": {
+    "schema_version": 1,
+    "seed": 202612030186,
+    "phase": 3,
+    "mode": "normal",
+    "special": null,
+    "sources": [
+      {
+        "name": "00_-leading-hyphen.mov",
+        "relative": "nested assets \u03a9/00_-leading-hyphen.mov",
+        "width": 216,
+        "height": 270,
+        "fps": 30,
+        "frames": 118,
+        "duration": 3.933333333333333,
+        "vfr": false,
+        "sar": "1/2",
+        "rotation": 90,
+        "audio_channels": 2,
+        "audio_rate": 32000,
+        "audio_codec": "aac",
+        "clipped": false,
+        "caption_offset_ms": 600,
+        "anchors": [
+          {
+            "start": 0.59,
+            "end": 1.377,
+            "text": "BLUE PANEL"
+          },
+          {
+            "start": 2.163,
+            "end": 3.147,
+            "text": "GREEN PANEL"
+          },
+          {
+            "start": 3.533,
+            "end": 3.853,
+            "text": "AMBER PANEL"
+          }
+        ],
+        "background": [
+          50,
+          33,
+          44
+        ],
+        "tone_hz": 880
+      }
+    ],
+    "presets": [
+      {
+        "id": "stress-0",
+        "name": "Seed 202612030186 destination 0",
+        "width": 180,
+        "height": 320,
+        "fps": 25.0,
+        "duration_seconds": null,
+        "min_duration": 2.5,
+        "max_duration": 7,
+        "crf": 20,
+        "audio_bitrate": 192000,
+        "sample_rate": 48000,
+        "channels": 2,
+        "max_peak_dbfs": -6.0,
+        "fit": "pad",
+        "require_captions": true,
+        "min_bytes": 0,
+        "max_bytes": 20000000
+      }
+    ],
+    "rights": "Original synthetic rectangles and tones. CC0-1.0.",
+    "fault_after_export": null
+  },
+  "adjustments": {
+    "caption_anchors": [
+      {
+        "start": 0.59,
+        "end": 1.377,
+        "text": "BLUE PANEL"
+      },
+      {
+        "start": 2.163,
+        "end": 3.147,
+        "text": "GREEN PANEL"
+      },
+      {
+        "start": 3.533,
+        "end": 3.853,
+        "text": "AMBER PANEL"
+      }
+    ],
+    "caption_reference": "Synthetic color-panel generator, deterministic seed 202612030186",
+    "rotation_override": 0,
+    "caption_offset_ms": -600,
+    "trim_captions": true
+  },
+  "measured_source_video_end_exact": "59/15",
+  "measured_source_audio_end_exact": "488/125"
+}
