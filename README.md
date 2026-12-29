@@ -45,14 +45,21 @@ The default audio target is 192 kb/s, with a decoded sample-peak ceiling of -1 d
 
 The [CC0 fixture folder](fixtures/README.md) contains wrong dimensions, real variable frame timestamps, erroneous rotation metadata, clipped audio, caption drift and a conforming source. The generator uses only authored shapes and synthesized tones. Its timing reference is explicit, so a caption timestamp check is never presented as general semantic understanding.
 
-For a check without exporting, use `preflight`. Its JSON separates sources that
+From a [prepared source checkout](docs/REBUILD.md), preview what needs to
+change with `preflight`. Its JSON separates sources that
 already match from sources ready for approval of proposed fixes. It exits 2 for
 any mismatch or blocker and retains warnings and caption-sync status. See the
 [read-only preflight command](docs/preflight-cli.md) for internal CI use.
 
 ```bash
-.venv/bin/python -m magic_encoder inspect fixtures/campaign --json
 .venv/bin/python -m magic_encoder preflight --source fixtures/campaign --preset reels --preset linkedin
+```
+
+An exit status of 2 is expected for these fixtures. Review the preflight report,
+then run the campaign after confirming the fixture adjustments.
+
+```bash
+.venv/bin/python -m magic_encoder inspect fixtures/campaign --json
 .venv/bin/python -m magic_encoder export \
   --source fixtures/campaign --project /tmp/magic-encoder-campaign \
   --preset reels --preset linkedin \
