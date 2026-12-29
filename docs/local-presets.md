@@ -51,10 +51,21 @@ Run these commands from the installed package directory, or replace
 ```sh
 ./MagicEncoder preset list
 ./MagicEncoder preset save --builtin reels --name 'Campaign Reels 30'
-./MagicEncoder preset export PRESET_ID --output /absolute/campaign.magic-preset.json
-./MagicEncoder preset import /absolute/campaign.magic-preset.json
-./MagicEncoder export --source /absolute/source --project /absolute/new-project \
-  --saved-preset PRESET_ID --preset linkedin --approve-fixes
+```
+
+Set `PRESET_ID` to the `preset.id` returned by `preset save`. Set `CAMPAIGN_SOURCE`
+to the input folder and `CAMPAIGN_PROJECT` to a new project path. The next block
+creates an exchange folder in your home directory, imports the portable file
+into a separate preset library, and exports using that library. The original
+library already contains the preset ID, so importing there would fail.
+
+```sh
+exchange_dir=$(mktemp -d "$HOME/magic-encoder-preset.XXXXXX") &&
+  ./MagicEncoder preset export "$PRESET_ID" --output "$exchange_dir/campaign.magic-preset.json" &&
+  ./MagicEncoder preset import "$exchange_dir/campaign.magic-preset.json" --directory "$exchange_dir/presets" &&
+  MAGIC_ENCODER_PRESET_DIR="$exchange_dir/presets" ./MagicEncoder export \
+    --source "$CAMPAIGN_SOURCE" --project "$CAMPAIGN_PROJECT" \
+    --saved-preset "$PRESET_ID" --preset linkedin --approve-fixes
 ```
 
 `preset list` reports full settings and the resolved library directory. Each
